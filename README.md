@@ -14,6 +14,7 @@
 - Số bước phải di chuyển nhiều hơn,
 - Tăng độ khó bằng cách sắp xếp các Khối đánh đố hơn.
 5. Nếu có thêm 1 tuần, bạn làm gì trước tiên?
+- Khắc phục lỗi ở câu 3.
 - Thêm 2 loại cơ chế mới. Loại hỗ trợ người, và loại tăng độ khó màn chơi. Cụ thể hơn:
    - Loại hỗ trợ người chơi: vật phẩm ngưng đồng hồ, vật phẩm phá block.
    - Loại thử thách: block không thể chọn (cằm) bởi người chơi nếu không đạt được một số điều kiện nhất định. Khối có 2 màu.
