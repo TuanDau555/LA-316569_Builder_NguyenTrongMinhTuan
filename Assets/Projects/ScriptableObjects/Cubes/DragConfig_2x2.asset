@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecfb9798c53eec148b4d56ed27a1e726, type: 3}
+  m_Name: DragConfig_2x2
+  m_EditorClassIdentifier: Assembly-CSharp::DragConfigSO
+  Gap: 0.2
+  footprint: {x: 2, y: 2}
+  dragHeight: 1
+  follow: 25
+  maxTilt: 10
+  dragScale: 1.15
+  blockMask:
+    serializedVersion: 2
+    m_Bits: 8
+  maxPitch: 2
+  minPitch: 1
+  pickClip:
+  - {fileID: 8300000, guid: 9d0113dd16699ce4ea3c58dd422fdc1f, type: 3}
+  - {fileID: 8300000, guid: 2b8670b132d29984c93743808adbfcb3, type: 3}
+  - {fileID: 8300000, guid: 99001d6f0f253fd40b0c768f86436b29, type: 3}
+  - {fileID: 8300000, guid: d4b4564ad8ca7254c9d41efb905858eb, type: 3}
+  - {fileID: 8300000, guid: 4e002e449fed29440b6a89814af2e231, type: 3}
+  dropClip:
+  - {fileID: 8300000, guid: 632b1c41f6a368540970d173af4f782f, type: 3}
+  - {fileID: 8300000, guid: e759c65f76c80834abc572593f946008, type: 3}
+  - {fileID: 8300000, guid: e26b12344a8fdd2439361d014323be33, type: 3}
+  - {fileID: 8300000, guid: 09f8dc09efedc414784e7ba556669245, type: 3}
+  - {fileID: 8300000, guid: 1340ba1fa579f674ab71453241682a8a, type: 3}
